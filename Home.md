@@ -1,1 +1,1 @@
-Welcome to the CommandLineParsing wiki!
+CommandLineParsing是一个.net平台下的符合GNU标准的命令行解释库，它把命令行解析看做序列化。
